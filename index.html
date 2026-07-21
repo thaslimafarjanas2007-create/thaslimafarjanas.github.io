@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rasmi | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Rasmi<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="greet">Hello, I'm</p>
+      <h1>Rasmi</h1>
+      <h2 class="typing"><span id="typed-text"></span></h2>
+      <p class="hero-desc">Building full-stack apps, one project at a time.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="assets/resume.pdf" class="btn btn-outline" download>Download Resume</a>
+      </div>
+      <div class="socials">
+        <a href="#" target="_blank">GitHub</a>
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">Email</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="assets/profile.jpg" alt="Rasmi profile photo">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <p>
+        I'm a third-year Computer Science student passionate about building 
+        full-stack applications that solve real-world campus problems. 
+        I love turning ideas into polished, presentation-ready products — 
+        from database design to a clean, professional UI.
+      </p>
+      <div class="about-stats">
+        <div class="stat"><h3>10+</h3><p>Projects Built</p></div>
+        <div class="stat"><h3>3rd</h3><p>Year CS Student</p></div>
+        <div class="stat"><h3>5+</h3><p>Tech Stacks</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">HTML5</div>
+      <div class="skill-card">CSS3</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">React.js</div>
+      <div class="skill-card">Node.js</div>
+      <div class="skill-card">Express.js</div>
+      <div class="skill-card">SQLite</div>
+      <div class="skill-card">Python</div>
+      <div class="skill-card">Git & GitHub</div>
+      <div class="skill-card">REST APIs</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <img src="assets/images/project1.jpg" alt="CampusConnect">
+        <div class="project-info">
+          <h3>CampusConnect</h3>
+          <p>College management web app with attendance, marks tracking and event management.</p>
+          <div class="tags"><span>React</span><span>Node.js</span><span>SQLite</span></div>
+          <div class="project-links">
+            <a href="#" target="_blank">Live Demo</a>
+            <a href="#" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="assets/images/project2.jpg" alt="GateSense">
+        <div class="project-info">
+          <h3>GateSense</h3>
+          <p>Smart Bus Gate Entry & GPS Tracking System with AI-powered license plate recognition.</p>
+          <div class="tags"><span>Node.js</span><span>Socket.IO</span><span>AI/ML</span></div>
+          <div class="project-links">
+            <a href="#" target="_blank">Live Demo</a>
+            <a href="#" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="assets/images/project3.jpg" alt="Project 3">
+        <div class="project-info">
+          <h3>Your Next Project</h3>
+          <p>Short description goes here.</p>
+          <div class="tags"><span>Tech</span><span>Stack</span></div>
+          <div class="project-links">
+            <a href="#" target="_blank">Live Demo</a>
+            <a href="#" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <form id="contact-form" class="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+    <p id="form-status"></p>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Rasmi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
